@@ -253,14 +253,10 @@ namespace FufuLauncher.Constants
         public const string PluginStoreLeaderboardUrl = PluginStoreBaseUrl + PluginStoreApiPrefix + "/leaderboard";
         public const string PluginStoreDownloadTokenUrl = PluginStoreBaseUrl + PluginStoreApiPrefix + "/download-token";
         public const string PluginStorePrivateAccessUrl = PluginStoreBaseUrl + PluginStoreApiPrefix + "/private-access";
-        public const string ConstraintStatusUrl = "https://fu1.fun/constraint.json";
-        public const string ConstraintDialogUrl = "https://fu1.fun/dialog.json";
 
         public const string TelemetryBaseUrl = "https://data.fufu.skin";
         public const string TelemetryChallengeUrl = TelemetryBaseUrl + "/api/v1/challenge";
         public const string TelemetrySubmitUrl = TelemetryBaseUrl + "/api/v1/telemetry";
-
-        public const string BanCheckUrl = "https://fu1.fun/Unlock.json";
 
         public const string SentryDsn =
             "https://9c8e89f029c240e3dba227979a26759a@o4511497397272576.ingest.de.sentry.io/4511497409265745";
